@@ -1,0 +1,41 @@
+{
+  "model_type": "Educational_Level_1_NMOS",
+  "not_tsmc_180nm_bsim3v3": true,
+  "dataset_path": "dataset\\MOSFET_Master_Dataset.csv",
+  "rows": 300,
+  "columns": 32,
+  "n_ml_features": 29,
+  "missing_values": 0,
+  "infinite_values": 0,
+  "negative_id_entries": 0,
+  "negative_gm_entries": 0,
+  "exact_duplicate_rows": 0,
+  "duplicate_feature_rows": 0,
+  "duplicate_sim_ids": 0,
+  "flagged_leakage_columns": [],
+  "non_monotonic_id_vgs_rows": 0,
+  "max_w_over_l_consistency_err": 4.444444456908059e-07,
+  "target_stats": {
+    "min_V": 0.3684777700441295,
+    "max_V": 1.0507799305919403,
+    "mean_V": 0.7181331079202493,
+    "std_V": 0.1786521535482681,
+    "iqr_V": 0.2993283421627104,
+    "unique_values": 300
+  },
+  "group_counts": {
+    "L_0.5um": 60,
+    "L_1.0um": 60,
+    "L_1.8um": 60,
+    "L_3.0um": 60,
+    "L_5.0um": 60
+  },
+  "physics_audit_correlations": {
+    "corr_Vth_vs_VTO_spice_AUDIT_ONLY": 0.9768541618794336,
+    "corr_Vth_vs_TEMP_C": -0.2309527157926575,
+    "corr_Vth_vs_KP_spice_AUDIT_ONLY": -0.09309234494360553,
+    "corr_Vth_vs_W_over_L": 0.026467351879107735,
+    "corr_Vth_vs_VDS_V": 0.013864979358434655
+  },
+  "all_validation_checks_passed": true
+}

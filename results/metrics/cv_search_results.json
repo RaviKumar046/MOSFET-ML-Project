@@ -1,0 +1,113 @@
+{
+  "best_model_name": "Random Forest",
+  "models": {
+    "KNN": {
+      "best_params": {
+        "n_neighbors": 7,
+        "p": 1,
+        "weights": "distance"
+      },
+      "cv_rmse_mean": 0.05309106277553577,
+      "cv_rmse_std": 0.006260897346261685,
+      "train_metrics": {
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "RMSE": 0.0,
+        "R2": 1.0
+      },
+      "test_metrics": {
+        "MAE": 0.04034614367866496,
+        "MSE": 0.0025757320048818886,
+        "RMSE": 0.050751669971360436,
+        "R2": 0.9070068067046158
+      },
+      "group_kfold_rmse_mean": 0.05898138071765045,
+      "group_kfold_rmse_std": 0.011081924392360925,
+      "group_kfold_r2_mean": 0.8880319115434553,
+      "high_vgs_only_best_params": {
+        "n_neighbors": 3,
+        "p": 1,
+        "weights": "distance"
+      },
+      "high_vgs_only_cv_rmse": 0.11321476365493247,
+      "high_vgs_only_test_metrics": {
+        "MAE": 0.0841756684981304,
+        "MSE": 0.01134059613476935,
+        "RMSE": 0.10649223509143449,
+        "R2": 0.5905636741529507
+      }
+    },
+    "Decision Tree": {
+      "best_params": {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "min_samples_split": 10
+      },
+      "cv_rmse_mean": 0.03320724900475431,
+      "cv_rmse_std": 0.002358950098622377,
+      "train_metrics": {
+        "MAE": 0.00955328888029449,
+        "MSE": 0.00015335902221153466,
+        "RMSE": 0.012383820985928965,
+        "R2": 0.995328755912856
+      },
+      "test_metrics": {
+        "MAE": 0.02038407870402521,
+        "MSE": 0.0006404729687869905,
+        "RMSE": 0.025307567421366094,
+        "R2": 0.9768766212967842
+      },
+      "group_kfold_rmse_mean": 0.03126225989944925,
+      "group_kfold_rmse_std": 0.003514412169296879,
+      "group_kfold_r2_mean": 0.9690486056737644,
+      "high_vgs_only_best_params": {
+        "max_depth": 6,
+        "min_samples_leaf": 6,
+        "min_samples_split": 2
+      },
+      "high_vgs_only_cv_rmse": 0.10740462916518641,
+      "high_vgs_only_test_metrics": {
+        "MAE": 0.07730099862347126,
+        "MSE": 0.008861313661121608,
+        "RMSE": 0.09413455083613884,
+        "R2": 0.6800746923290655
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "n_estimators": 100
+      },
+      "cv_rmse_mean": 0.02004443780396492,
+      "cv_rmse_std": 0.0029817200471279003,
+      "train_metrics": {
+        "MAE": 0.005563245605511857,
+        "MSE": 5.259904805021467e-05,
+        "RMSE": 0.007252520117187864,
+        "R2": 0.9983978575981329
+      },
+      "test_metrics": {
+        "MAE": 0.012987575870300893,
+        "MSE": 0.0002456872992987458,
+        "RMSE": 0.015674415437225905,
+        "R2": 0.9911298044708821
+      },
+      "group_kfold_rmse_mean": 0.020147582859130455,
+      "group_kfold_rmse_std": 0.003926402748921737,
+      "group_kfold_r2_mean": 0.9868153986879671,
+      "high_vgs_only_best_params": {
+        "max_depth": 15,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "high_vgs_only_cv_rmse": 0.08196918665262416,
+      "high_vgs_only_test_metrics": {
+        "MAE": 0.05908957579517312,
+        "MSE": 0.005175116851742796,
+        "RMSE": 0.07193828502086212,
+        "R2": 0.8131596607068652
+      }
+    }
+  }
+}

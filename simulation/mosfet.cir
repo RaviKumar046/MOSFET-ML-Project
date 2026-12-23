@@ -1,0 +1,34 @@
+
+* =========================================
+* MOSFET ML PROJECT
+* Experiment 1: NMOS Transfer Characteristics
+* =========================================
+
+VDS d 0 DC 1
+VGS g 0 DC 0
+
+* NMOS transistor
+M1 d g 0 0 NMOS W=10u L=1u
+
+* Level 1 MOSFET model
+.model NMOS NMOS LEVEL=1
++ VTO=0.7
++ KP=100u
++ LAMBDA=0.02
+
+
+.control
+
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+
+* Perform DC sweep
+dc VGS 0 2 0.01
+
+* Export gate voltage and drain current
+wrdata mosfet_output.csv -i(VDS)
+
+.endc
+.end
+

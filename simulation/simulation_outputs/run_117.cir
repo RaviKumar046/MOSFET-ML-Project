@@ -1,0 +1,23 @@
+* Educational Level-1 NMOS Simulation: run_117
+* Group: L_5.0um | Seed: 42
+* NOTE: NOT a TSMC 180 nm BSIM3v3 model.
+.option TEMP=80.38 TNOM=27.0
+
+VDS d 0 DC 2.3651
+VGS g 0 DC 0
+
+M1 d g 0 0 NMOS W=5.125u L=5.0u
+
+.model NMOS NMOS LEVEL=1
++ VTO=0.64852
++ KP=1.0056370000e-04
++ LAMBDA=0.03861
+
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+dc VGS 0.0 2.5 0.005
+wrdata run_117.csv -i(VDS)
+.endc
+.end
