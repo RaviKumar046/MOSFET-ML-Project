@@ -112,3 +112,16 @@ Upload `python/MOSFET_ML_Project.ipynb` to Google Colab. When executed in Colab,
 ## Detailed Report
 
 See [PROJECT_REPORT.md](results/PROJECT_REPORT.md) for the full methodology, semiconductor physics interpretation, validation analysis, limitations, and future scope.
+
+---
+
+## Web App
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Pick a held-out sample device or upload a `VGS,ID` CSV to see the predicted `Vth`, the constant-current value and the transfer curve.
+
+**What the model does:** the target is extracted from the same `ID–VGS` curve that supplies the features, so the model learns to approximate constant-current extraction from a few sampled bias points. It is a learning exercise, not a replacement for direct extraction.
